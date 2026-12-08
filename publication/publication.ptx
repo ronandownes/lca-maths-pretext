@@ -1,1 +1,1 @@
-<publication><common><tableofcontents level="2"/></common><html><css theme="default-modern" palette="blue-green"/><knowl example="no" example-solution="no"/></html></publication>
+<publication><source><directories external="../assets"/></source><latex><cover front="lca-maths-cover.pdf"/></latex><common><tableofcontents level="2"/></common><html><css theme="default-modern" palette="blue-green"/><knowl example="no" example-solution="no"/></html></publication>
