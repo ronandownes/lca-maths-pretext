@@ -1,1 +1,1 @@
-<project ptx-version="2"><targets><target name="web" format="html"/><target name="print" format="pdf" output-filename="lca-mathematical-applications.pdf"/><target name="print-latex" format="latex" output-filename="main.tex"/></targets></project>
+<project ptx-version="2"><targets><target name="web" format="html"><stringparams html.css.extra="external/reader.css"/></target><target name="print" format="pdf" output-filename="lca-mathematical-applications.pdf"/><target name="print-latex" format="latex" output-filename="main.tex"/></targets></project>
