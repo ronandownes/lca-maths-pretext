@@ -6,6 +6,8 @@ This first edition covers all four Leaving Certificate Applied Mathematical Appl
 
 [Official NCCA descriptor](https://www.curriculumonline.ie/senior-cycle/lca/mathematical-applications/)
 
+[Read the published PreTeXt book](https://ronandownes.github.io/books/lca/read/lca-maths.html)
+
 ## Build
 
 1. Open this folder in VS Code. It contains project.ptx.
@@ -17,4 +19,4 @@ Edit the lesson files under source/module-1 through source/module-4.
 
 ## Repository
 
-Suggested GitHub repository: lca-maths-pretext. The student-facing book title is LCA Mathematical Applications. Publish only the built web folder, not student portfolios.
+This repository contains the canonical PreTeXt source. The generated online edition is published on the Well Connected website. The student-facing book title is LCA Mathematical Applications. Publish only the built web folder, not student portfolios.
